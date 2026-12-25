@@ -1,0 +1,12 @@
+# Never commit secrets, credentials, or machine-specific memory/notes
+memory/
+*.bak-*
+.env
+.env.*
+secrets.json
+*.pem
+*.key
+id_rsa*
+# Local-only host/credential notes
+hosts.local
+*.local
